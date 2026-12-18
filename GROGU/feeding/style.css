@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body { background: #e7e0cf; color: #383a36; font-family: Arial, sans-serif; }
+.scene { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; gap: 18px; }
+h1 { margin: 0; font-size: clamp(15px, 2vw, 24px); letter-spacing: .12em; text-align: center; }
+.character { width: min(72vw, 540px); height: min(48vh, 390px); display: grid; place-items: center; }
+.character img { width: 100%; height: 100%; object-fit: contain; transition: transform .2s; }
+.character img.eating { animation: nibble .4s ease; }
+#message { margin: 0; min-height: 22px; font-size: 13px; letter-spacing: .12em; text-align: center; }
+.foods { width: min(92vw, 670px); display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(8px, 2vw, 24px); }
+.food { aspect-ratio: 1; padding: 12%; border: 2px solid #383a36; border-radius: 16px; background: #f6f1e6; cursor: pointer; transition: transform .2s, background .2s; }
+.food:hover { transform: translateY(-7px); background: #fffaf1; }
+.food:focus-visible { outline: 3px solid #6b916e; outline-offset: 3px; }
+.food img { width: 100%; height: 100%; object-fit: contain; }
+@keyframes nibble { 0%,100% { transform: scale(1); } 45% { transform: scale(1.07) rotate(-2deg); } }
+@media(max-width: 480px) { .scene { gap: 12px; } .character { width: 88vw; height: 40vh; } .food { border-radius: 10px; padding: 7%; } }
+
+.back-to-map {position:fixed;top:16px;left:16px;z-index:20;padding:10px 14px;border-radius:6px;background:#1b2828df;color:#fff;text-decoration:none;font:13px Arial,sans-serif}
+.back-to-map:hover {background:#405951}
+
+h1,#message,.hint,.reaction{display:none!important}.back-to-map{background:none;color:inherit;font-size:30px;padding:0}.food{border:0;background:transparent;touch-action:none}.food:hover{background:transparent}.food img{pointer-events:none}
+
+.back-to-map{position:fixed;top:16px;left:16px;z-index:100;width:44px;height:44px;display:grid;place-items:center;padding:0;box-sizing:border-box;border:1px solid #fff;border-radius:50%;background:#292933;color:#fff;text-decoration:none;line-height:0;font-size:0;cursor:pointer;pointer-events:auto;text-shadow:none}
+.back-to-map svg{display:block;width:24px;height:24px;pointer-events:none}
+.back-to-map:hover,.back-to-map:focus-visible{background:#505054;color:#fff}
+.back-to-map:focus-visible{outline:2px solid #fff;outline-offset:2px}

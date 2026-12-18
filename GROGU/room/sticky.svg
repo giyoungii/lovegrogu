@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><defs><style>
+      .cls-1 {
+        fill: #e8eaea;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-12, .cls-13, .cls-16, .cls-17 {
+        stroke-width: 4px;
+      }
+
+      .cls-1, .cls-2, .cls-6, .cls-7, .cls-9, .cls-10, .cls-13, .cls-15, .cls-16, .cls-17 {
+        stroke: #383a36;
+      }
+
+      .cls-2 {
+        fill: #373836;
+      }
+
+      .cls-3 {
+        stroke: #0a0a0a;
+      }
+
+      .cls-3, .cls-11 {
+        stroke-width: 3px;
+      }
+
+      .cls-4 {
+        fill: #1c1c1c;
+      }
+
+      .cls-4, .cls-5, .cls-8, .cls-12, .cls-14 {
+        stroke: #000;
+      }
+
+      .cls-5 {
+        fill: #111;
+      }
+
+      .cls-6 {
+        fill: #606d6d;
+      }
+
+      .cls-7 {
+        fill: #bdcdd1;
+      }
+
+      .cls-18 {
+        fill: #849170;
+      }
+
+      .cls-8 {
+        fill: #ffff94;
+      }
+
+      .cls-19, .cls-13 {
+        fill: #fff;
+      }
+
+      .cls-10 {
+        fill: #7c7c7c;
+      }
+
+      .cls-20 {
+        font-family: SDBaikzongyulPil-bMd-KSCpc-EUC-H, 'Sandoll BaikzongyulPil';
+        font-size: 23.07px;
+        font-weight: 500;
+      }
+
+      .cls-21 {
+        fill: #c6bda3;
+      }
+
+      .cls-11 {
+        stroke: #353535;
+      }
+
+      .cls-11, .cls-22 {
+        fill: #96a87d;
+      }
+
+      .cls-12 {
+        fill: #303030;
+      }
+
+      .cls-23 {
+        fill: #252828;
+      }
+
+      .cls-14 {
+        stroke-width: 9px;
+      }
+
+      .cls-14, .cls-15 {
+        fill: none;
+      }
+
+      .cls-16 {
+        fill: #249b9b;
+      }
+
+      .cls-17 {
+        fill: #2ba9af;
+      }
+    </style></defs><g>
+    <path class="cls-8" d="M1364.39,309.99l-122.78,26.55-22.37-103.45,116.6-25.21,17.36,80.29c1.09,5.05,3.13,9.84,6.01,14.13l5.17,7.69Z"/>
+    <text class="cls-20" transform="translate(1242.59 266.33) rotate(-12.2)"><tspan x="0" y="0">find </tspan><tspan x="0" y="27.68">baby yoda</tspan></text>
+  </g></svg>

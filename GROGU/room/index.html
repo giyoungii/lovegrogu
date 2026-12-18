@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROGU — MY ROOM</title>
+  <link rel="stylesheet" href="style.css">
+<script src="../experience.js"></script></head>
+<body>
+  <main class="room">
+    <img class="room-art" src="room.svg" alt="그로구 소품이 있는 방과 노트북">
+    <iframe class="monitor" src="screen.html" title="요다 사이에서 그로구 찾기"></iframe>
+    <img class="sticky" src="sticky.svg" alt="find baby yoda">
+  <div class="portal" aria-hidden="true"><img src="../cockpit/hyper.jpg" alt=""></div>
+  </main>
+  <script>
+    Experience.reset(); ['feeding','sleep','cockpit','play','knob'].forEach(k=>sessionStorage.removeItem('done-'+k));
+    window.addEventListener('message', (event) => {
+      if (event.source !== document.querySelector('.monitor').contentWindow) return;
+      if (event.data?.type === 'grogu-found') {
+        Experience.update(d=>{d.wrong=event.data.wrong;d.restarts=event.data.restarts;});
+        if (document.body.classList.contains('jumping')) return;
+        const r = document.querySelector('.monitor').getBoundingClientRect();
+        const room = document.querySelector('.room');
+        const b = room.getBoundingClientRect();
+        room.style.transformOrigin = `${r.left+r.width/2-b.left}px ${r.top+r.height/2-b.top}px`;
+        document.body.classList.add('jumping');
+        setTimeout(() => location.href = '../map/index.html', 1250);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Razor Crest | Cockpit</title><link rel="stylesheet" href="style.css"><script src="../experience.js"></script></head><body>
+<main id="viewport"><div id="stage" class="stage"><div id="ship" class="ship"><canvas id="stars" aria-hidden="true"></canvas><div id="hyper" class="hyper" aria-hidden="true"><img src="hyper.jpg" alt=""></div><div id="laserField" class="laser-field"></div><img class="cockpit" src="cockpit.svg" alt="레이저 크레스트 조종석"><div id="planetView" aria-hidden="true"></div><button id="navOpen" aria-label="은하계 지도" type="button"></button><div id="screenGlow" class="screen-glow"></div>
+<button class="hotspot black" style="--x:22.85%;--y:72.9%;--w:4.2%;--h:7.8%" data-action="missile" aria-label="왼쪽 큰 버튼: 미사일 발사"></button>
+<button class="hotspot black" style="--x:27.45%;--y:72.5%;--w:3.2%;--h:6.1%" data-action="shake" aria-label="왼쪽 작은 버튼: 기체 흔들림"></button>
+<button class="hotspot black" style="--x:68.5%;--y:73%;--w:3.5%;--h:7.2%" data-action="hyper" aria-label="오른쪽 첫 버튼: 하이퍼 점프"></button>
+<button class="hotspot black" style="--x:72.7%;--y:73%;--w:3.5%;--h:7.2%" data-action="scan" aria-label="오른쪽 두번째 버튼: 스캔"></button>
+<button class="hotspot black" style="--x:76.5%;--y:73%;--w:3.5%;--h:7.2%" data-action="alarm" aria-label="오른쪽 세번째 버튼: 경고등"></button>
+<button class="hotspot black" style="--x:17.2%;--y:88.6%;--w:6.7%;--h:10.6%" data-action="missile" aria-label="왼쪽 아래 버튼: 미사일"></button>
+<button class="hotspot black" style="--x:69.2%;--y:83%;--w:10.5%;--h:7.6%" data-action="shake" aria-label="오른쪽 아래 버튼: 흔들림"></button>
+<button class="hotspot black" style="--x:87.2%;--y:69.8%;--w:3.5%;--h:7.1%" data-action="hyper" aria-label="오른쪽 측면 버튼: 하이퍼 점프"></button>
+<button class="hotspot black" style="--x:87.5%;--y:76.2%;--w:3.5%;--h:6.8%" data-action="scan" aria-label="오른쪽 측면 버튼: 스캔"></button>
+<button class="hotspot black" style="--x:87.4%;--y:83.3%;--w:4%;--h:7.4%" data-action="alarm" aria-label="오른쪽 측면 버튼: 경고등"></button>
+<div class="handle-base left-base"></div><div class="handle-base right-base"></div>
+<button class="handle" id="leftHandle" style="--x:34.5%;--y:74.2%" aria-label="왼쪽 조종 손잡이 드래그"></button><button class="handle" id="rightHandle" style="--x:60.9%;--y:74.2%" aria-label="오른쪽 조종 손잡이 드래그"></button>
+<span class="knob-stem" aria-hidden="true"></span><button id="knob" aria-label="은색 구슬" title="" type="button"></button><div id="status" class="status" role="status" aria-live="polite">BLACK BUTTONS: ACTION / GRAY LEVERS: DRAG</div><div id="scanLine" class="scan-line"></div><div id="flash" class="flash"></div></div>
+
+<div id="navMap" role="dialog" aria-label="은하계 지도" hidden><button id="navClose" aria-label="닫기">×</button><svg viewBox="0 0 400 250" aria-hidden="true"><ellipse cx="200" cy="125" rx="180" ry="86" transform="rotate(-20 200 125)"/><ellipse cx="200" cy="125" rx="130" ry="56" transform="rotate(-20 200 125)"/><path d="M70 70L180 115L310 65L275 185L95 190L180 115"/></svg><div id="navNodes"></div></div><div id="arm" class="arm"><img src="arm.svg" alt=""></div></div>
+<div class="hud"><a href="../map/index.html" class="back-map" aria-label="우주선으로 돌아가기"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button id="reset" type="button">RESET</button></div><p class="help">검은 버튼을 누르거나 연회색 손잡이를 잡고 움직여 보세요. 마우스 손끝이 클릭 지점입니다.</p></main><script src="script.js"></script><script>sessionStorage.setItem('done-cockpit','1');</script></body></html>

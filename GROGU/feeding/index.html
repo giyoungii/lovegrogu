@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed Grogu</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+<script src="../experience.js"></script></head>
+<body>
+  <main class="scene">
+    <h1>WHAT SHOULD GROGU EAT?</h1>
+    <div class="character">
+      <img id="grogu" src="assets/grogu-bab.svg" alt="음식을 기다리는 그로구">
+    </div>
+    <p id="message" aria-live="polite">CHOOSE A FOOD</p>
+    <div class="foods" aria-label="음식 선택">
+      <button class="food" data-name="거미" aria-label="거미 먹이기"><img src="assets/spider.svg" alt=""></button>
+      <button class="food" data-name="파란 마카롱" aria-label="파란 마카롱 먹이기"><img src="assets/macaron.svg" alt=""></button>
+      <button class="food" data-name="문어" aria-label="문어 먹이기"><img src="assets/octopus.svg" alt=""></button>
+      <button class="food" data-name="개구리" aria-label="개구리 먹이기"><img src="assets/frog.svg" alt=""></button>
+    </div>
+  </main>
+  <a class="back-to-map" aria-label="도면으로 돌아가기" href="../map/index.html"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <script>sessionStorage.setItem('done-feeding', '1');</script>
+</body>
+</html>

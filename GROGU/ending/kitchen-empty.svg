@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="_레이어_1" data-name="레이어 1" viewBox="0 0 1920 1080">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #5e544e;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14 {
+        stroke: #383a36;
+        stroke-miterlimit: 10;
+        stroke-width: 4px;
+      }
+
+      .cls-2 {
+        fill: #e3e7e8;
+      }
+
+      .cls-15 {
+        fill: #564d4a;
+      }
+
+      .cls-3 {
+        fill: #c0cacc;
+      }
+
+      .cls-4 {
+        fill: #858b8c;
+      }
+
+      .cls-5 {
+        fill: #bdcdd1;
+      }
+
+      .cls-6 {
+        fill: #9aa2a5;
+      }
+
+      .cls-7 {
+        fill: #2b2d2d;
+      }
+
+      .cls-8 {
+        fill: #cdd2d3;
+      }
+
+      .cls-9 {
+        fill: #eefdff;
+      }
+
+      .cls-10 {
+        fill: #3b3e3f;
+      }
+
+      .cls-16 {
+        fill: #c6bda3;
+      }
+
+      .cls-11 {
+        fill: #fff;
+      }
+
+      .cls-12 {
+        fill: #343535;
+      }
+
+      .cls-17 {
+        fill: #96a87d;
+      }
+
+      .cls-13 {
+        fill: #4c4f4f;
+      }
+
+      .cls-14 {
+        fill: #53b4c1;
+      }
+    </style>
+  </defs>
+  <rect class="cls-5" x="1.64" y="2.66" width="1920" height="1080"/>
+  <rect class="cls-1" x="-1.78" y="857.72" width="1924.13" height="225.73"/>
+  <rect class="cls-11" x="76.44" y="-40.19" width="533.25" height="894.82"/>
+  <rect class="cls-8" x="614.89" y="295.36" width="418.79" height="556.66"/>
+  <rect class="cls-8" x="1497.5" y="378.6" width="480.42" height="473.42"/>
+  <rect class="cls-13" x="659.11" y="58.65" width="345.96" height="231.51"/>
+  <rect class="cls-11" x="76.44" y="-40.19" width="263.35" height="686.72"/>
+  <rect class="cls-11" x="344.37" y="-40.19" width="263.35" height="686.72"/>
+  <rect class="cls-9" x="621.46" y="296.05" width="409.77" height="185.01"/>
+  <rect class="cls-9" x="624.13" y="489.28" width="404.36" height="362.74"/>
+  <rect class="cls-7" x="675.67" y="76.39" width="243.11" height="185.91"/>
+  <ellipse class="cls-7" cx="963.95" cy="242.73" rx="24.84" ry="25.59"/>
+  <rect class="cls-2" x="1058.43" y="393.07" width="422.22" height="454.94"/>
+  <rect class="cls-2" x="1508.98" y="400.87" width="266.85" height="350.24"/>
+  <rect class="cls-2" x="1775.83" y="400.87" width="266.85" height="350.24"/>
+  <polygon class="cls-4" points="1851.56 243.83 1851.56 241.09 1762.78 241.09 1762.78 275.3 1817.52 275.3 1817.52 375.2 1851.73 375.2 1851.73 243.83 1851.56 243.83"/>
+  <rect class="cls-12" x="1765.52" y="264.35" width="32.84" height="42.42"/>
+  <circle class="cls-3" cx="1273.4" cy="652.31" r="182.2"/>
+  <circle class="cls-10" cx="1271.45" cy="654.26" r="135.37"/>
+  <ellipse class="cls-10" cx="1276.32" cy="435.03" rx="33.13" ry="26.31"/>
+  <rect class="cls-6" x="1321.14" y="405.8" width="146.15" height="61.09"/>
+<g id="room-detail" stroke="#383a36" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<g fill="none" stroke="#a0abad"><path d="M91 15V630H325 M359 15V630H592"/><path d="M91 664H592V838H91Z"/></g>
+<g fill="#aab4b6"><rect x="305" y="275" width="12" height="76" rx="4"/><rect x="366" y="275" width="12" height="76" rx="4"/><rect x="274" y="680" width="130" height="10" rx="4"/><rect x="644" y="320" width="13" height="106" rx="4"/><rect x="644" y="513" width="13" height="126" rx="4"/><rect x="1530" y="421" width="82" height="11" rx="4"/><rect x="1798" y="421" width="82" height="11" rx="4"/></g>
+<g fill="none" stroke="#a4adaf"><path d="M1518 765H1920 M1074 480H1465"/><circle cx="1271" cy="654" r="151"/><path d="M1160 631Q1174 568 1238 550" stroke="#737e80" stroke-width="5"/></g>
+<g fill="#aab9b9" stroke="none"><rect x="1334" y="417" width="77" height="19" rx="2"/><circle cx="1428" cy="426" r="5"/><circle cx="1446" cy="426" r="5"/></g>
+<g fill="none" stroke="#858b8c"><path d="M690 91H903V247H690Z"/><path d="M949 91H979M949 102H979M949 113H979"/></g>
+<g fill="#aab9b9" stroke="none"><rect x="943" y="133" width="42" height="19" rx="2"/><circle cx="951" cy="173" r="4"/><circle cx="965" cy="173" r="4"/><circle cx="979" cy="173" r="4"/></g>
+<path d="M1510 390H1920" stroke="#a0abad" fill="none"/>
+</g>
+  </svg>

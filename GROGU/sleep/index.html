@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROGU — SLEEP</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+<script src="../experience.js"></script></head>
+<body>
+  <main class="scene" id="scene" aria-label="잠자는 그로구">
+    <img class="layer" src="background.svg" alt="" aria-hidden="true">
+    <img class="layer grogu" id="grogu" src="grogu.svg" alt="" aria-hidden="true">
+    <img class="layer foreground" src="foreground.svg" alt="" aria-hidden="true">
+    <button class="touch-area" id="touch" aria-label="잠자는 그로구 건드리기"></button>
+    <div class="reaction" id="reaction" role="status" aria-live="polite"></div>
+    <p class="hint">그로구를 눌러 보거나 마우스를 크게 움직여 보세요.</p>
+  </main>
+  <a class="back-to-map" aria-label="도면으로 돌아가기" href="../map/index.html"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <script>sessionStorage.setItem('done-sleep', '1');</script>
+</body>
+</html>

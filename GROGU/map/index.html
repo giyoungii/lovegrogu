@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAZOR CREST — FLOOR MAP</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="../experience.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="map" aria-label="레이저 크레스트 층별 도면">
+      <img id="floor-map" class="ship" src="floor1.svg" alt="레이저 크레스트 1층 도면">
+      <div id="grogu-layer" class="grogu-layer"></div>
+    </div>
+    <nav class="floor-buttons" aria-label="층 선택">
+      <button class="floor-btn active" data-floor="1" aria-pressed="true">1층</button>
+      <button class="floor-btn" data-floor="2" aria-pressed="false">2층</button>
+    </nav>
+    <div class="map-progress"><span id="progress">체험 완료 0/5</span><a id="finish" href="../result/index.html">결과 확인 →</a></div>
+  </main>
+</body>
+</html>

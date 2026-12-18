@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; }
+body { display: grid; place-items: center; background: #bdccce; }
+
+/* SVG 원본의 1920 × 1080 비율 유지 */
+.room {
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  aspect-ratio: 16 / 9;
+}
+.room-art { display: block; width: 100%; height: 100%; }
+
+/* room.svg의 노트북 검은 화면 영역 */
+.monitor {
+  position: absolute;
+  left: 28.35%;
+  top: 22.15%;
+  width: 41.95%;
+  height: 45.05%;
+  border: 0;
+  border-radius: 3.3% / 5%;
+  background: #17201d;
+}
+
+body{overflow:hidden}.portal{position:absolute;left:28.35%;top:22.15%;width:41.95%;height:45.05%;border-radius:3.3% / 5%;overflow:hidden;opacity:0;pointer-events:none;background:#101425}.portal img{width:100%;height:100%;object-fit:cover}.jumping .portal{animation:portal-in 1.25s both}.jumping .portal img{animation:stars-in 1.25s ease-in both}.jumping .room{animation:pull-in 1.25s cubic-bezier(.55,.05,.85,.55) both;pointer-events:none}@keyframes portal-in{0%{opacity:0}12%,100%{opacity:1}}@keyframes stars-in{0%{transform:scale(.7)}100%{transform:scale(4)}}@keyframes pull-in{0%,12%{transform:scale(1)}85%{transform:scale(5)}100%{transform:scale(12)}}@media(prefers-reduced-motion:reduce){.jumping .room,.jumping .portal img{animation:none}.jumping .portal{opacity:1;animation:none}}
+
+.sticky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}.portal{z-index:3}.jumping .sticky{opacity:0}
